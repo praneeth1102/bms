@@ -422,7 +422,7 @@
       "date": "20261217",
       "cat": "EXECUTIVE",
       "price": "345.00",
-      "status": "2"
+      "status": "1"
     },
     "CTNR|17662|20261217|VIP": {
       "venue": "Cinepolis: TNR North City, Suchitra, Hyderabad",
@@ -622,7 +622,7 @@
       "date": "20261217",
       "cat": "3D RECLINER",
       "price": "404.00",
-      "status": "1"
+      "status": "0"
     },
     "MMAH|64139|20261217|3D CLASSIC": {
       "venue": "MovieMax: AMR, ECIL Secunderabad",
@@ -688,14 +688,6 @@
       "price": "418.00",
       "status": "0"
     },
-    "ILKS|14101|20261217|PRIME ROWS": {
-      "venue": "PVR Lakeshore PXL 4K Laser ATMOS DTS-X Y Junction",
-      "time": "08:25 AM",
-      "date": "20261217",
-      "cat": "PRIME ROWS",
-      "price": "359.00",
-      "status": "0"
-    },
     "ILKS|14101|20261217|CLASSIC ROWS": {
       "venue": "PVR Lakeshore PXL 4K Laser ATMOS DTS-X Y Junction",
       "time": "08:25 AM",
@@ -704,12 +696,12 @@
       "price": "359.00",
       "status": "0"
     },
-    "ILKS|14102|20261217|LOUNGER ROWS": {
+    "ILKS|14101|20261217|PRIME ROWS": {
       "venue": "PVR Lakeshore PXL 4K Laser ATMOS DTS-X Y Junction",
-      "time": "12:00 PM",
+      "time": "08:25 AM",
       "date": "20261217",
-      "cat": "LOUNGER ROWS",
-      "price": "418.00",
+      "cat": "PRIME ROWS",
+      "price": "359.00",
       "status": "0"
     },
     "ILKS|14102|20261217|RECLINER ROWS": {
@@ -717,6 +709,14 @@
       "time": "12:00 PM",
       "date": "20261217",
       "cat": "RECLINER ROWS",
+      "price": "418.00",
+      "status": "0"
+    },
+    "ILKS|14102|20261217|LOUNGER ROWS": {
+      "venue": "PVR Lakeshore PXL 4K Laser ATMOS DTS-X Y Junction",
+      "time": "12:00 PM",
+      "date": "20261217",
+      "cat": "LOUNGER ROWS",
       "price": "418.00",
       "status": "0"
     },
@@ -736,19 +736,19 @@
       "price": "359.00",
       "status": "0"
     },
-    "ILKS|14106|20261217|RECLINER ROWS": {
-      "venue": "PVR Lakeshore PXL 4K Laser ATMOS DTS-X Y Junction",
-      "time": "03:35 PM",
-      "date": "20261217",
-      "cat": "RECLINER ROWS",
-      "price": "418.00",
-      "status": "0"
-    },
     "ILKS|14106|20261217|LOUNGER ROWS": {
       "venue": "PVR Lakeshore PXL 4K Laser ATMOS DTS-X Y Junction",
       "time": "03:35 PM",
       "date": "20261217",
       "cat": "LOUNGER ROWS",
+      "price": "418.00",
+      "status": "0"
+    },
+    "ILKS|14106|20261217|RECLINER ROWS": {
+      "venue": "PVR Lakeshore PXL 4K Laser ATMOS DTS-X Y Junction",
+      "time": "03:35 PM",
+      "date": "20261217",
+      "cat": "RECLINER ROWS",
       "price": "418.00",
       "status": "0"
     },
@@ -816,19 +816,19 @@
       "price": "418.00",
       "status": "0"
     },
-    "ILKS|14107|20261217|CLASSIC ROWS": {
-      "venue": "PVR Lakeshore PXL 4K Laser ATMOS DTS-X Y Junction",
-      "time": "10:45 PM",
-      "date": "20261217",
-      "cat": "CLASSIC ROWS",
-      "price": "359.00",
-      "status": "0"
-    },
     "ILKS|14107|20261217|PRIME ROWS": {
       "venue": "PVR Lakeshore PXL 4K Laser ATMOS DTS-X Y Junction",
       "time": "10:45 PM",
       "date": "20261217",
       "cat": "PRIME ROWS",
+      "price": "359.00",
+      "status": "0"
+    },
+    "ILKS|14107|20261217|CLASSIC ROWS": {
+      "venue": "PVR Lakeshore PXL 4K Laser ATMOS DTS-X Y Junction",
+      "time": "10:45 PM",
+      "date": "20261217",
+      "cat": "CLASSIC ROWS",
       "price": "359.00",
       "status": "0"
     },
@@ -1030,7 +1030,7 @@
       "date": "20261217",
       "cat": "VIP",
       "price": "400.00",
-      "status": "0"
+      "status": "3"
     },
     "CVMU|5497|20261217|3D PLATINUM SOFA": {
       "venue": "Cineverse Multiplex: Uppal",
@@ -1062,7 +1062,7 @@
       "date": "20261217",
       "cat": "3D GOLD",
       "price": "345.00",
-      "status": "3"
+      "status": "2"
     },
     "CVMU|5502|20261217|3D PLATINUM SOFA": {
       "venue": "Cineverse Multiplex: Uppal",
@@ -1094,7 +1094,7 @@
       "date": "20261217",
       "cat": "3D GOLD",
       "price": "345.00",
-      "status": "3"
+      "status": "2"
     },
     "PNNG|43181|20261217|RECLINER": {
       "venue": "PVR: Next Galleria Mall, Panjagutta",
@@ -1848,54 +1848,6 @@
       "price": "345.00",
       "status": "1"
     },
-    "MRRG|26636|20261217|3D EXECUTIVE": {
-      "venue": "Miraj Cinemas: Raghavendra, Malkajgiri",
-      "time": "12:50 PM",
-      "date": "20261217",
-      "cat": "3D EXECUTIVE",
-      "price": "225.00",
-      "status": "0"
-    },
-    "MRRG|26636|20261217|3D GOLD": {
-      "venue": "Miraj Cinemas: Raghavendra, Malkajgiri",
-      "time": "12:50 PM",
-      "date": "20261217",
-      "cat": "3D GOLD",
-      "price": "285.00",
-      "status": "0"
-    },
-    "MRRG|26636|20261217|3D EXECUTIVEP": {
-      "venue": "Miraj Cinemas: Raghavendra, Malkajgiri",
-      "time": "12:50 PM",
-      "date": "20261217",
-      "cat": "3D EXECUTIVEP",
-      "price": "225.00",
-      "status": "2"
-    },
-    "MRRG|26638|20261217|3D EXECUTIVE": {
-      "venue": "Miraj Cinemas: Raghavendra, Malkajgiri",
-      "time": "07:10 PM",
-      "date": "20261217",
-      "cat": "3D EXECUTIVE",
-      "price": "225.00",
-      "status": "0"
-    },
-    "MRRG|26638|20261217|3D GOLD": {
-      "venue": "Miraj Cinemas: Raghavendra, Malkajgiri",
-      "time": "07:10 PM",
-      "date": "20261217",
-      "cat": "3D GOLD",
-      "price": "285.00",
-      "status": "0"
-    },
-    "MRRG|26638|20261217|3D EXECUTIVEP": {
-      "venue": "Miraj Cinemas: Raghavendra, Malkajgiri",
-      "time": "07:10 PM",
-      "date": "20261217",
-      "cat": "3D EXECUTIVEP",
-      "price": "225.00",
-      "status": "2"
-    },
     "PRCX|15308|20261217|RECLINER": {
       "venue": "PVR: RK Cineplex, Hyderabad",
       "time": "09:05 AM",
@@ -1975,6 +1927,54 @@
       "cat": "CLASSIC",
       "price": "345.00",
       "status": "1"
+    },
+    "MRRG|26636|20261217|3D EXECUTIVE": {
+      "venue": "Miraj Cinemas: Raghavendra, Malkajgiri",
+      "time": "12:50 PM",
+      "date": "20261217",
+      "cat": "3D EXECUTIVE",
+      "price": "225.00",
+      "status": "0"
+    },
+    "MRRG|26636|20261217|3D GOLD": {
+      "venue": "Miraj Cinemas: Raghavendra, Malkajgiri",
+      "time": "12:50 PM",
+      "date": "20261217",
+      "cat": "3D GOLD",
+      "price": "285.00",
+      "status": "0"
+    },
+    "MRRG|26636|20261217|3D EXECUTIVEP": {
+      "venue": "Miraj Cinemas: Raghavendra, Malkajgiri",
+      "time": "12:50 PM",
+      "date": "20261217",
+      "cat": "3D EXECUTIVEP",
+      "price": "225.00",
+      "status": "2"
+    },
+    "MRRG|26638|20261217|3D EXECUTIVE": {
+      "venue": "Miraj Cinemas: Raghavendra, Malkajgiri",
+      "time": "07:10 PM",
+      "date": "20261217",
+      "cat": "3D EXECUTIVE",
+      "price": "225.00",
+      "status": "0"
+    },
+    "MRRG|26638|20261217|3D GOLD": {
+      "venue": "Miraj Cinemas: Raghavendra, Malkajgiri",
+      "time": "07:10 PM",
+      "date": "20261217",
+      "cat": "3D GOLD",
+      "price": "285.00",
+      "status": "0"
+    },
+    "MRRG|26638|20261217|3D EXECUTIVEP": {
+      "venue": "Miraj Cinemas: Raghavendra, Malkajgiri",
+      "time": "07:10 PM",
+      "date": "20261217",
+      "cat": "3D EXECUTIVEP",
+      "price": "225.00",
+      "status": "2"
     }
   },
   "dates": {
