@@ -26,7 +26,7 @@
     },
     "PRHN|259352|20261217| EXECUTIVE + 3D Glass": {
       "venue": "Prasads Multiplex: Hyderabad",
-      "time": "10:55 AM",
+      "time": "11:00 AM",
       "date": "20261217",
       "cat": " EXECUTIVE + 3D Glass",
       "price": "325.00",
@@ -80,6 +80,14 @@
       "price": "400.00",
       "status": "0"
     },
+    "PRHN|260060|20261217| EXECUTIVE + 3D Glass": {
+      "venue": "Prasads Multiplex: Hyderabad",
+      "time": "08:00 PM",
+      "date": "20261217",
+      "cat": " EXECUTIVE + 3D Glass",
+      "price": "325.00",
+      "status": "1"
+    },
     "PRHN|259083|20261217| EXECUTIVE + 3D Glass": {
       "venue": "Prasads Multiplex: Hyderabad",
       "time": "08:20 PM",
@@ -94,6 +102,14 @@
       "date": "20261217",
       "cat": " EXECUTIVE + 3D Glass",
       "price": "325.00",
+      "status": "0"
+    },
+    "PRHN|259272|20261217|GOLD + 3D GlassL": {
+      "venue": "Prasads Multiplex: Hyderabad",
+      "time": "11:35 PM",
+      "date": "20261217",
+      "cat": "GOLD + 3D GlassL",
+      "price": "400.00",
       "status": "0"
     },
     "ALUC|7007|20261217|3D PLATINUM": {
@@ -392,13 +408,29 @@
       "price": "345.00",
       "status": "0"
     },
+    "CTNR|19018|20261217|EXECUTIVE": {
+      "venue": "Cinepolis: TNR North City, Suchitra, Hyderabad",
+      "time": "09:15 AM",
+      "date": "20261217",
+      "cat": "EXECUTIVE",
+      "price": "345.00",
+      "status": "2"
+    },
+    "CTNR|19018|20261217|VIP": {
+      "venue": "Cinepolis: TNR North City, Suchitra, Hyderabad",
+      "time": "09:15 AM",
+      "date": "20261217",
+      "cat": "VIP",
+      "price": "400.00",
+      "status": "0"
+    },
     "CTNR|17693|20261217|EXECUTIVE": {
       "venue": "Cinepolis: TNR North City, Suchitra, Hyderabad",
       "time": "09:30 AM",
       "date": "20261217",
       "cat": "EXECUTIVE",
       "price": "345.00",
-      "status": "1"
+      "status": "0"
     },
     "CTNR|18993|20261217|EXECUTIVE": {
       "venue": "Cinepolis: TNR North City, Suchitra, Hyderabad",
@@ -432,6 +464,22 @@
       "price": "400.00",
       "status": "0"
     },
+    "CTNR|19019|20261217|EXECUTIVE": {
+      "venue": "Cinepolis: TNR North City, Suchitra, Hyderabad",
+      "time": "12:40 PM",
+      "date": "20261217",
+      "cat": "EXECUTIVE",
+      "price": "345.00",
+      "status": "2"
+    },
+    "CTNR|19019|20261217|VIP": {
+      "venue": "Cinepolis: TNR North City, Suchitra, Hyderabad",
+      "time": "12:40 PM",
+      "date": "20261217",
+      "cat": "VIP",
+      "price": "400.00",
+      "status": "0"
+    },
     "CTNR|17694|20261217|EXECUTIVE": {
       "venue": "Cinepolis: TNR North City, Suchitra, Hyderabad",
       "time": "12:50 PM",
@@ -446,7 +494,7 @@
       "date": "20261217",
       "cat": "EXECUTIVE",
       "price": "345.00",
-      "status": "3"
+      "status": "2"
     },
     "CTNR|18994|20261217|VIP": {
       "venue": "Cinepolis: TNR North City, Suchitra, Hyderabad",
@@ -472,6 +520,22 @@
       "price": "400.00",
       "status": "0"
     },
+    "CTNR|19020|20261217|EXECUTIVE": {
+      "venue": "Cinepolis: TNR North City, Suchitra, Hyderabad",
+      "time": "04:00 PM",
+      "date": "20261217",
+      "cat": "EXECUTIVE",
+      "price": "345.00",
+      "status": "2"
+    },
+    "CTNR|19020|20261217|VIP": {
+      "venue": "Cinepolis: TNR North City, Suchitra, Hyderabad",
+      "time": "04:00 PM",
+      "date": "20261217",
+      "cat": "VIP",
+      "price": "400.00",
+      "status": "0"
+    },
     "CTNR|17695|20261217|EXECUTIVE": {
       "venue": "Cinepolis: TNR North City, Suchitra, Hyderabad",
       "time": "04:10 PM",
@@ -486,7 +550,7 @@
       "date": "20261217",
       "cat": "EXECUTIVE",
       "price": "345.00",
-      "status": "3"
+      "status": "2"
     },
     "CTNR|18995|20261217|VIP": {
       "venue": "Cinepolis: TNR North City, Suchitra, Hyderabad",
@@ -507,6 +571,22 @@
     "CTNR|17662|20261217|VIP": {
       "venue": "Cinepolis: TNR North City, Suchitra, Hyderabad",
       "time": "04:35 PM",
+      "date": "20261217",
+      "cat": "VIP",
+      "price": "400.00",
+      "status": "0"
+    },
+    "CTNR|19021|20261217|EXECUTIVE": {
+      "venue": "Cinepolis: TNR North City, Suchitra, Hyderabad",
+      "time": "07:20 PM",
+      "date": "20261217",
+      "cat": "EXECUTIVE",
+      "price": "345.00",
+      "status": "2"
+    },
+    "CTNR|19021|20261217|VIP": {
+      "venue": "Cinepolis: TNR North City, Suchitra, Hyderabad",
+      "time": "07:20 PM",
       "date": "20261217",
       "cat": "VIP",
       "price": "400.00",
@@ -552,6 +632,22 @@
       "price": "400.00",
       "status": "0"
     },
+    "CTNR|19022|20261217|EXECUTIVE": {
+      "venue": "Cinepolis: TNR North City, Suchitra, Hyderabad",
+      "time": "10:40 PM",
+      "date": "20261217",
+      "cat": "EXECUTIVE",
+      "price": "345.00",
+      "status": "2"
+    },
+    "CTNR|19022|20261217|VIP": {
+      "venue": "Cinepolis: TNR North City, Suchitra, Hyderabad",
+      "time": "10:40 PM",
+      "date": "20261217",
+      "cat": "VIP",
+      "price": "400.00",
+      "status": "0"
+    },
     "CTNR|17697|20261217|EXECUTIVE": {
       "venue": "Cinepolis: TNR North City, Suchitra, Hyderabad",
       "time": "10:50 PM",
@@ -566,7 +662,7 @@
       "date": "20261217",
       "cat": "EXECUTIVE",
       "price": "345.00",
-      "status": "3"
+      "status": "2"
     },
     "CTNR|18997|20261217|VIP": {
       "venue": "Cinepolis: TNR North City, Suchitra, Hyderabad",
@@ -622,7 +718,7 @@
       "date": "20261217",
       "cat": "3D CLASSIC",
       "price": "345.00",
-      "status": "3"
+      "status": "2"
     },
     "MMAH|64136|20261217|3D PRIME": {
       "venue": "MovieMax: AMR, ECIL Secunderabad",
@@ -654,7 +750,7 @@
       "date": "20261217",
       "cat": "3D PRIME",
       "price": "345.00",
-      "status": "1"
+      "status": "0"
     },
     "MMAH|64141|20261217|3D RECLINER": {
       "venue": "MovieMax: AMR, ECIL Secunderabad",
@@ -742,7 +838,7 @@
       "date": "20261217",
       "cat": "3D CLASSIC",
       "price": "345.00",
-      "status": "3"
+      "status": "2"
     },
     "MMAH|64139|20261217|3D PRIME": {
       "venue": "MovieMax: AMR, ECIL Secunderabad",
@@ -774,7 +870,7 @@
       "date": "20261217",
       "cat": "3D PRIME",
       "price": "345.00",
-      "status": "1"
+      "status": "0"
     },
     "MMAH|64144|20261217|3D RECLINER": {
       "venue": "MovieMax: AMR, ECIL Secunderabad",
@@ -800,19 +896,19 @@
       "price": "418.00",
       "status": "0"
     },
-    "ILKS|14101|20261217|PRIME ROWS": {
-      "venue": "PVR Lakeshore PXL 4K Laser ATMOS DTS-X Y Junction",
-      "time": "08:25 AM",
-      "date": "20261217",
-      "cat": "PRIME ROWS",
-      "price": "359.00",
-      "status": "0"
-    },
     "ILKS|14101|20261217|CLASSIC ROWS": {
       "venue": "PVR Lakeshore PXL 4K Laser ATMOS DTS-X Y Junction",
       "time": "08:25 AM",
       "date": "20261217",
       "cat": "CLASSIC ROWS",
+      "price": "359.00",
+      "status": "0"
+    },
+    "ILKS|14101|20261217|PRIME ROWS": {
+      "venue": "PVR Lakeshore PXL 4K Laser ATMOS DTS-X Y Junction",
+      "time": "08:25 AM",
+      "date": "20261217",
+      "cat": "PRIME ROWS",
       "price": "359.00",
       "status": "0"
     },
@@ -832,19 +928,19 @@
       "price": "418.00",
       "status": "0"
     },
-    "ILKS|14102|20261217|CLASSIC ROWS": {
-      "venue": "PVR Lakeshore PXL 4K Laser ATMOS DTS-X Y Junction",
-      "time": "12:00 PM",
-      "date": "20261217",
-      "cat": "CLASSIC ROWS",
-      "price": "359.00",
-      "status": "0"
-    },
     "ILKS|14102|20261217|PRIME ROWS": {
       "venue": "PVR Lakeshore PXL 4K Laser ATMOS DTS-X Y Junction",
       "time": "12:00 PM",
       "date": "20261217",
       "cat": "PRIME ROWS",
+      "price": "359.00",
+      "status": "0"
+    },
+    "ILKS|14102|20261217|CLASSIC ROWS": {
+      "venue": "PVR Lakeshore PXL 4K Laser ATMOS DTS-X Y Junction",
+      "time": "12:00 PM",
+      "date": "20261217",
+      "cat": "CLASSIC ROWS",
       "price": "359.00",
       "status": "0"
     },
@@ -864,14 +960,6 @@
       "price": "418.00",
       "status": "0"
     },
-    "ILKS|14106|20261217|CLASSIC ROWS": {
-      "venue": "PVR Lakeshore PXL 4K Laser ATMOS DTS-X Y Junction",
-      "time": "03:35 PM",
-      "date": "20261217",
-      "cat": "CLASSIC ROWS",
-      "price": "359.00",
-      "status": "0"
-    },
     "ILKS|14106|20261217|PRIME ROWS": {
       "venue": "PVR Lakeshore PXL 4K Laser ATMOS DTS-X Y Junction",
       "time": "03:35 PM",
@@ -880,12 +968,12 @@
       "price": "359.00",
       "status": "0"
     },
-    "ILKS|14104|20261217|RECLINER ROWS": {
+    "ILKS|14106|20261217|CLASSIC ROWS": {
       "venue": "PVR Lakeshore PXL 4K Laser ATMOS DTS-X Y Junction",
-      "time": "07:10 PM",
+      "time": "03:35 PM",
       "date": "20261217",
-      "cat": "RECLINER ROWS",
-      "price": "418.00",
+      "cat": "CLASSIC ROWS",
+      "price": "359.00",
       "status": "0"
     },
     "ILKS|14104|20261217|LOUNGER ROWS": {
@@ -896,12 +984,12 @@
       "price": "418.00",
       "status": "0"
     },
-    "ILKS|14104|20261217|CLASSIC ROWS": {
+    "ILKS|14104|20261217|RECLINER ROWS": {
       "venue": "PVR Lakeshore PXL 4K Laser ATMOS DTS-X Y Junction",
       "time": "07:10 PM",
       "date": "20261217",
-      "cat": "CLASSIC ROWS",
-      "price": "359.00",
+      "cat": "RECLINER ROWS",
+      "price": "418.00",
       "status": "0"
     },
     "ILKS|14104|20261217|PRIME ROWS": {
@@ -909,6 +997,14 @@
       "time": "07:10 PM",
       "date": "20261217",
       "cat": "PRIME ROWS",
+      "price": "359.00",
+      "status": "0"
+    },
+    "ILKS|14104|20261217|CLASSIC ROWS": {
+      "venue": "PVR Lakeshore PXL 4K Laser ATMOS DTS-X Y Junction",
+      "time": "07:10 PM",
+      "date": "20261217",
+      "cat": "CLASSIC ROWS",
       "price": "359.00",
       "status": "0"
     },
@@ -950,7 +1046,7 @@
       "date": "20261217",
       "cat": "NORMAL",
       "price": "345.00",
-      "status": "0"
+      "status": "1"
     },
     "CPMH|8920|20261217|VIP": {
       "venue": "Cinepolis: Lulu Mall, Hyderabad",
@@ -1046,7 +1142,7 @@
       "date": "20261217",
       "cat": "VIP",
       "price": "400.00",
-      "status": "0"
+      "status": "3"
     },
     "ABCS|10717|20261217|NORMAL": {
       "venue": "Cinepolis: DSL Virtue Mall Uppal, Hyderabad",
@@ -1054,7 +1150,7 @@
       "date": "20261217",
       "cat": "NORMAL",
       "price": "345.00",
-      "status": "2"
+      "status": "3"
     },
     "ABCS|10717|20261217|EXECUTIVE": {
       "venue": "Cinepolis: DSL Virtue Mall Uppal, Hyderabad",
@@ -1158,7 +1254,7 @@
       "date": "20261217",
       "cat": "3D GOLD",
       "price": "345.00",
-      "status": "2"
+      "status": "1"
     },
     "CVMU|5501|20261217|3D PLATINUM SOFA": {
       "venue": "Cineverse Multiplex: Uppal",
@@ -1190,7 +1286,7 @@
       "date": "20261217",
       "cat": "3D GOLD",
       "price": "345.00",
-      "status": "2"
+      "status": "1"
     },
     "CVMU|5503|20261217|3D PLATINUM SOFA": {
       "venue": "Cineverse Multiplex: Uppal",
@@ -1206,7 +1302,159 @@
       "date": "20261217",
       "cat": "3D GOLD",
       "price": "345.00",
+      "status": "1"
+    },
+    "PVTS|26161|20261217|RECLINER": {
+      "venue": "PVR: Atrium Gachibowli, Hyderabad",
+      "time": "08:10 AM",
+      "date": "20261217",
+      "cat": "RECLINER",
+      "price": "404.00",
+      "status": "0"
+    },
+    "PVTS|26161|20261217|CLASSIC": {
+      "venue": "PVR: Atrium Gachibowli, Hyderabad",
+      "time": "08:10 AM",
+      "date": "20261217",
+      "cat": "CLASSIC",
+      "price": "345.00",
+      "status": "0"
+    },
+    "PVTS|26162|20261217|RECLINER": {
+      "venue": "PVR: Atrium Gachibowli, Hyderabad",
+      "time": "11:45 AM",
+      "date": "20261217",
+      "cat": "RECLINER",
+      "price": "404.00",
+      "status": "0"
+    },
+    "PVTS|26162|20261217|CLASSIC": {
+      "venue": "PVR: Atrium Gachibowli, Hyderabad",
+      "time": "11:45 AM",
+      "date": "20261217",
+      "cat": "CLASSIC",
+      "price": "345.00",
+      "status": "0"
+    },
+    "PVTS|26163|20261217|RECLINER": {
+      "venue": "PVR: Atrium Gachibowli, Hyderabad",
+      "time": "03:20 PM",
+      "date": "20261217",
+      "cat": "RECLINER",
+      "price": "404.00",
+      "status": "0"
+    },
+    "PVTS|26163|20261217|CLASSIC": {
+      "venue": "PVR: Atrium Gachibowli, Hyderabad",
+      "time": "03:20 PM",
+      "date": "20261217",
+      "cat": "CLASSIC",
+      "price": "345.00",
+      "status": "0"
+    },
+    "PVTS|26164|20261217|RECLINER": {
+      "venue": "PVR: Atrium Gachibowli, Hyderabad",
+      "time": "06:55 PM",
+      "date": "20261217",
+      "cat": "RECLINER",
+      "price": "404.00",
+      "status": "0"
+    },
+    "PVTS|26164|20261217|CLASSIC": {
+      "venue": "PVR: Atrium Gachibowli, Hyderabad",
+      "time": "06:55 PM",
+      "date": "20261217",
+      "cat": "CLASSIC",
+      "price": "345.00",
+      "status": "0"
+    },
+    "PVTS|26165|20261217|RECLINER": {
+      "venue": "PVR: Atrium Gachibowli, Hyderabad",
+      "time": "10:30 PM",
+      "date": "20261217",
+      "cat": "RECLINER",
+      "price": "404.00",
+      "status": "0"
+    },
+    "PVTS|26165|20261217|CLASSIC": {
+      "venue": "PVR: Atrium Gachibowli, Hyderabad",
+      "time": "10:30 PM",
+      "date": "20261217",
+      "cat": "CLASSIC",
+      "price": "345.00",
+      "status": "0"
+    },
+    "SSRM|7026|20261217|Platinum": {
+      "venue": "Sri Sai Ram 70mm A/C 4k RGB Dolby 7.1:Malkajgiri",
+      "time": "08:15 AM",
+      "date": "20261217",
+      "cat": "Platinum",
+      "price": "215.00",
+      "status": "0"
+    },
+    "SSRM|7026|20261217|Gold": {
+      "venue": "Sri Sai Ram 70mm A/C 4k RGB Dolby 7.1:Malkajgiri",
+      "time": "08:15 AM",
+      "date": "20261217",
+      "cat": "Gold",
+      "price": "190.00",
+      "status": "1"
+    },
+    "SSRM|7026|20261217|Silver": {
+      "venue": "Sri Sai Ram 70mm A/C 4k RGB Dolby 7.1:Malkajgiri",
+      "time": "08:15 AM",
+      "date": "20261217",
+      "cat": "Silver",
+      "price": "90.00",
+      "status": "3"
+    },
+    "SSRM|7027|20261217|Platinum": {
+      "venue": "Sri Sai Ram 70mm A/C 4k RGB Dolby 7.1:Malkajgiri",
+      "time": "02:45 PM",
+      "date": "20261217",
+      "cat": "Platinum",
+      "price": "215.00",
+      "status": "1"
+    },
+    "SSRM|7027|20261217|Gold": {
+      "venue": "Sri Sai Ram 70mm A/C 4k RGB Dolby 7.1:Malkajgiri",
+      "time": "02:45 PM",
+      "date": "20261217",
+      "cat": "Gold",
+      "price": "190.00",
       "status": "2"
+    },
+    "SSRM|7027|20261217|Silver": {
+      "venue": "Sri Sai Ram 70mm A/C 4k RGB Dolby 7.1:Malkajgiri",
+      "time": "02:45 PM",
+      "date": "20261217",
+      "cat": "Silver",
+      "price": "90.00",
+      "status": "3"
+    },
+    "SSRM|7028|20261217|Platinum": {
+      "venue": "Sri Sai Ram 70mm A/C 4k RGB Dolby 7.1:Malkajgiri",
+      "time": "06:45 PM",
+      "date": "20261217",
+      "cat": "Platinum",
+      "price": "215.00",
+      "status": "1"
+    },
+    "SSRM|7028|20261217|Gold": {
+      "venue": "Sri Sai Ram 70mm A/C 4k RGB Dolby 7.1:Malkajgiri",
+      "time": "06:45 PM",
+      "date": "20261217",
+      "cat": "Gold",
+      "price": "190.00",
+      "status": "2"
+    },
+    "SSRM|7028|20261217|Silver": {
+      "venue": "Sri Sai Ram 70mm A/C 4k RGB Dolby 7.1:Malkajgiri",
+      "time": "06:45 PM",
+      "date": "20261217",
+      "cat": "Silver",
+      "price": "90.00",
+      "status": "3"
     },
     "PNNG|43181|20261217|RECLINER": {
       "venue": "PVR: Next Galleria Mall, Panjagutta",
@@ -1285,6 +1533,118 @@
       "time": "10:30 PM",
       "date": "20261217",
       "cat": "CLASSIC",
+      "price": "345.00",
+      "status": "0"
+    },
+    "AKYJ|35430|20261217|ROYALE": {
+      "venue": "INOX: Ashoka One, 4K LASER Dolby ATMOS: Kukatpally",
+      "time": "08:10 AM",
+      "date": "20261217",
+      "cat": "ROYALE",
+      "price": "404.00",
+      "status": "0"
+    },
+    "AKYJ|35430|20261217|EXECUTIVE": {
+      "venue": "INOX: Ashoka One, 4K LASER Dolby ATMOS: Kukatpally",
+      "time": "08:10 AM",
+      "date": "20261217",
+      "cat": "EXECUTIVE",
+      "price": "345.00",
+      "status": "0"
+    },
+    "AKYJ|35479|20261217|ROYALE": {
+      "venue": "INOX: Ashoka One, 4K LASER Dolby ATMOS: Kukatpally",
+      "time": "09:20 AM",
+      "date": "20261217",
+      "cat": "ROYALE",
+      "price": "404.00",
+      "status": "0"
+    },
+    "AKYJ|35479|20261217|EXECUTIVE": {
+      "venue": "INOX: Ashoka One, 4K LASER Dolby ATMOS: Kukatpally",
+      "time": "09:20 AM",
+      "date": "20261217",
+      "cat": "EXECUTIVE",
+      "price": "345.00",
+      "status": "0"
+    },
+    "AKYJ|35480|20261217|ROYALE": {
+      "venue": "INOX: Ashoka One, 4K LASER Dolby ATMOS: Kukatpally",
+      "time": "12:45 PM",
+      "date": "20261217",
+      "cat": "ROYALE",
+      "price": "404.00",
+      "status": "0"
+    },
+    "AKYJ|35480|20261217|EXECUTIVE": {
+      "venue": "INOX: Ashoka One, 4K LASER Dolby ATMOS: Kukatpally",
+      "time": "12:45 PM",
+      "date": "20261217",
+      "cat": "EXECUTIVE",
+      "price": "345.00",
+      "status": "0"
+    },
+    "AKYJ|35432|20261217|ROYALE": {
+      "venue": "INOX: Ashoka One, 4K LASER Dolby ATMOS: Kukatpally",
+      "time": "03:20 PM",
+      "date": "20261217",
+      "cat": "ROYALE",
+      "price": "404.00",
+      "status": "0"
+    },
+    "AKYJ|35432|20261217|EXECUTIVE": {
+      "venue": "INOX: Ashoka One, 4K LASER Dolby ATMOS: Kukatpally",
+      "time": "03:20 PM",
+      "date": "20261217",
+      "cat": "EXECUTIVE",
+      "price": "345.00",
+      "status": "0"
+    },
+    "AKYJ|35482|20261217|ROYALE": {
+      "venue": "INOX: Ashoka One, 4K LASER Dolby ATMOS: Kukatpally",
+      "time": "07:35 PM",
+      "date": "20261217",
+      "cat": "ROYALE",
+      "price": "404.00",
+      "status": "0"
+    },
+    "AKYJ|35482|20261217|EXECUTIVE": {
+      "venue": "INOX: Ashoka One, 4K LASER Dolby ATMOS: Kukatpally",
+      "time": "07:35 PM",
+      "date": "20261217",
+      "cat": "EXECUTIVE",
+      "price": "345.00",
+      "status": "0"
+    },
+    "AKYJ|35434|20261217|ROYALE": {
+      "venue": "INOX: Ashoka One, 4K LASER Dolby ATMOS: Kukatpally",
+      "time": "10:30 PM",
+      "date": "20261217",
+      "cat": "ROYALE",
+      "price": "404.00",
+      "status": "0"
+    },
+    "AKYJ|35434|20261217|EXECUTIVE": {
+      "venue": "INOX: Ashoka One, 4K LASER Dolby ATMOS: Kukatpally",
+      "time": "10:30 PM",
+      "date": "20261217",
+      "cat": "EXECUTIVE",
+      "price": "345.00",
+      "status": "1"
+    },
+    "AKYJ|35483|20261217|ROYALE": {
+      "venue": "INOX: Ashoka One, 4K LASER Dolby ATMOS: Kukatpally",
+      "time": "11:00 PM",
+      "date": "20261217",
+      "cat": "ROYALE",
+      "price": "404.00",
+      "status": "0"
+    },
+    "AKYJ|35483|20261217|EXECUTIVE": {
+      "venue": "INOX: Ashoka One, 4K LASER Dolby ATMOS: Kukatpally",
+      "time": "11:00 PM",
+      "date": "20261217",
+      "cat": "EXECUTIVE",
       "price": "345.00",
       "status": "1"
     },
@@ -1448,278 +1808,6 @@
       "price": "404.00",
       "status": "0"
     },
-    "PVTS|26161|20261217|RECLINER": {
-      "venue": "PVR: Atrium Gachibowli, Hyderabad",
-      "time": "08:10 AM",
-      "date": "20261217",
-      "cat": "RECLINER",
-      "price": "404.00",
-      "status": "0"
-    },
-    "PVTS|26161|20261217|CLASSIC": {
-      "venue": "PVR: Atrium Gachibowli, Hyderabad",
-      "time": "08:10 AM",
-      "date": "20261217",
-      "cat": "CLASSIC",
-      "price": "345.00",
-      "status": "0"
-    },
-    "PVTS|26162|20261217|RECLINER": {
-      "venue": "PVR: Atrium Gachibowli, Hyderabad",
-      "time": "11:45 AM",
-      "date": "20261217",
-      "cat": "RECLINER",
-      "price": "404.00",
-      "status": "0"
-    },
-    "PVTS|26162|20261217|CLASSIC": {
-      "venue": "PVR: Atrium Gachibowli, Hyderabad",
-      "time": "11:45 AM",
-      "date": "20261217",
-      "cat": "CLASSIC",
-      "price": "345.00",
-      "status": "0"
-    },
-    "PVTS|26163|20261217|RECLINER": {
-      "venue": "PVR: Atrium Gachibowli, Hyderabad",
-      "time": "03:20 PM",
-      "date": "20261217",
-      "cat": "RECLINER",
-      "price": "404.00",
-      "status": "0"
-    },
-    "PVTS|26163|20261217|CLASSIC": {
-      "venue": "PVR: Atrium Gachibowli, Hyderabad",
-      "time": "03:20 PM",
-      "date": "20261217",
-      "cat": "CLASSIC",
-      "price": "345.00",
-      "status": "0"
-    },
-    "PVTS|26164|20261217|RECLINER": {
-      "venue": "PVR: Atrium Gachibowli, Hyderabad",
-      "time": "06:55 PM",
-      "date": "20261217",
-      "cat": "RECLINER",
-      "price": "404.00",
-      "status": "0"
-    },
-    "PVTS|26164|20261217|CLASSIC": {
-      "venue": "PVR: Atrium Gachibowli, Hyderabad",
-      "time": "06:55 PM",
-      "date": "20261217",
-      "cat": "CLASSIC",
-      "price": "345.00",
-      "status": "0"
-    },
-    "PVTS|26165|20261217|RECLINER": {
-      "venue": "PVR: Atrium Gachibowli, Hyderabad",
-      "time": "10:30 PM",
-      "date": "20261217",
-      "cat": "RECLINER",
-      "price": "404.00",
-      "status": "0"
-    },
-    "PVTS|26165|20261217|CLASSIC": {
-      "venue": "PVR: Atrium Gachibowli, Hyderabad",
-      "time": "10:30 PM",
-      "date": "20261217",
-      "cat": "CLASSIC",
-      "price": "345.00",
-      "status": "0"
-    },
-    "AKYJ|35430|20261217|ROYALE": {
-      "venue": "INOX: Ashoka One, 4K LASER Dolby ATMOS: Kukatpally",
-      "time": "08:10 AM",
-      "date": "20261217",
-      "cat": "ROYALE",
-      "price": "404.00",
-      "status": "0"
-    },
-    "AKYJ|35430|20261217|EXECUTIVE": {
-      "venue": "INOX: Ashoka One, 4K LASER Dolby ATMOS: Kukatpally",
-      "time": "08:10 AM",
-      "date": "20261217",
-      "cat": "EXECUTIVE",
-      "price": "345.00",
-      "status": "0"
-    },
-    "AKYJ|35479|20261217|ROYALE": {
-      "venue": "INOX: Ashoka One, 4K LASER Dolby ATMOS: Kukatpally",
-      "time": "09:20 AM",
-      "date": "20261217",
-      "cat": "ROYALE",
-      "price": "404.00",
-      "status": "0"
-    },
-    "AKYJ|35479|20261217|EXECUTIVE": {
-      "venue": "INOX: Ashoka One, 4K LASER Dolby ATMOS: Kukatpally",
-      "time": "09:20 AM",
-      "date": "20261217",
-      "cat": "EXECUTIVE",
-      "price": "345.00",
-      "status": "1"
-    },
-    "AKYJ|35480|20261217|ROYALE": {
-      "venue": "INOX: Ashoka One, 4K LASER Dolby ATMOS: Kukatpally",
-      "time": "12:45 PM",
-      "date": "20261217",
-      "cat": "ROYALE",
-      "price": "404.00",
-      "status": "0"
-    },
-    "AKYJ|35480|20261217|EXECUTIVE": {
-      "venue": "INOX: Ashoka One, 4K LASER Dolby ATMOS: Kukatpally",
-      "time": "12:45 PM",
-      "date": "20261217",
-      "cat": "EXECUTIVE",
-      "price": "345.00",
-      "status": "1"
-    },
-    "AKYJ|35432|20261217|ROYALE": {
-      "venue": "INOX: Ashoka One, 4K LASER Dolby ATMOS: Kukatpally",
-      "time": "03:20 PM",
-      "date": "20261217",
-      "cat": "ROYALE",
-      "price": "404.00",
-      "status": "0"
-    },
-    "AKYJ|35432|20261217|EXECUTIVE": {
-      "venue": "INOX: Ashoka One, 4K LASER Dolby ATMOS: Kukatpally",
-      "time": "03:20 PM",
-      "date": "20261217",
-      "cat": "EXECUTIVE",
-      "price": "345.00",
-      "status": "1"
-    },
-    "AKYJ|35482|20261217|ROYALE": {
-      "venue": "INOX: Ashoka One, 4K LASER Dolby ATMOS: Kukatpally",
-      "time": "07:35 PM",
-      "date": "20261217",
-      "cat": "ROYALE",
-      "price": "404.00",
-      "status": "0"
-    },
-    "AKYJ|35482|20261217|EXECUTIVE": {
-      "venue": "INOX: Ashoka One, 4K LASER Dolby ATMOS: Kukatpally",
-      "time": "07:35 PM",
-      "date": "20261217",
-      "cat": "EXECUTIVE",
-      "price": "345.00",
-      "status": "0"
-    },
-    "AKYJ|35434|20261217|ROYALE": {
-      "venue": "INOX: Ashoka One, 4K LASER Dolby ATMOS: Kukatpally",
-      "time": "10:30 PM",
-      "date": "20261217",
-      "cat": "ROYALE",
-      "price": "404.00",
-      "status": "0"
-    },
-    "AKYJ|35434|20261217|EXECUTIVE": {
-      "venue": "INOX: Ashoka One, 4K LASER Dolby ATMOS: Kukatpally",
-      "time": "10:30 PM",
-      "date": "20261217",
-      "cat": "EXECUTIVE",
-      "price": "345.00",
-      "status": "1"
-    },
-    "AKYJ|35483|20261217|ROYALE": {
-      "venue": "INOX: Ashoka One, 4K LASER Dolby ATMOS: Kukatpally",
-      "time": "11:00 PM",
-      "date": "20261217",
-      "cat": "ROYALE",
-      "price": "404.00",
-      "status": "0"
-    },
-    "AKYJ|35483|20261217|EXECUTIVE": {
-      "venue": "INOX: Ashoka One, 4K LASER Dolby ATMOS: Kukatpally",
-      "time": "11:00 PM",
-      "date": "20261217",
-      "cat": "EXECUTIVE",
-      "price": "345.00",
-      "status": "1"
-    },
-    "MCSS|74115|20261217|3D EXECUTIVE": {
-      "venue": "Miraj Cinemas: Shalini Shivani, Kothapet",
-      "time": "10:00 AM",
-      "date": "20261217",
-      "cat": "3D EXECUTIVE",
-      "price": "345.00",
-      "status": "1"
-    },
-    "MCSS|74115|20261217|3D GOLD": {
-      "venue": "Miraj Cinemas: Shalini Shivani, Kothapet",
-      "time": "10:00 AM",
-      "date": "20261217",
-      "cat": "3D GOLD",
-      "price": "400.00",
-      "status": "0"
-    },
-    "MCSS|74116|20261217|3D EXECUTIVE": {
-      "venue": "Miraj Cinemas: Shalini Shivani, Kothapet",
-      "time": "01:15 PM",
-      "date": "20261217",
-      "cat": "3D EXECUTIVE",
-      "price": "345.00",
-      "status": "1"
-    },
-    "MCSS|74116|20261217|3D GOLD": {
-      "venue": "Miraj Cinemas: Shalini Shivani, Kothapet",
-      "time": "01:15 PM",
-      "date": "20261217",
-      "cat": "3D GOLD",
-      "price": "400.00",
-      "status": "0"
-    },
-    "MCSS|74117|20261217|3D EXECUTIVE": {
-      "venue": "Miraj Cinemas: Shalini Shivani, Kothapet",
-      "time": "04:30 PM",
-      "date": "20261217",
-      "cat": "3D EXECUTIVE",
-      "price": "345.00",
-      "status": "2"
-    },
-    "MCSS|74117|20261217|3D GOLD": {
-      "venue": "Miraj Cinemas: Shalini Shivani, Kothapet",
-      "time": "04:30 PM",
-      "date": "20261217",
-      "cat": "3D GOLD",
-      "price": "400.00",
-      "status": "0"
-    },
-    "MCSS|74118|20261217|3D EXECUTIVE": {
-      "venue": "Miraj Cinemas: Shalini Shivani, Kothapet",
-      "time": "07:45 PM",
-      "date": "20261217",
-      "cat": "3D EXECUTIVE",
-      "price": "345.00",
-      "status": "1"
-    },
-    "MCSS|74118|20261217|3D GOLD": {
-      "venue": "Miraj Cinemas: Shalini Shivani, Kothapet",
-      "time": "07:45 PM",
-      "date": "20261217",
-      "cat": "3D GOLD",
-      "price": "400.00",
-      "status": "0"
-    },
-    "MCSS|74119|20261217|3D EXECUTIVE": {
-      "venue": "Miraj Cinemas: Shalini Shivani, Kothapet",
-      "time": "11:00 PM",
-      "date": "20261217",
-      "cat": "3D EXECUTIVE",
-      "price": "345.00",
-      "status": "2"
-    },
-    "MCSS|74119|20261217|3D GOLD": {
-      "venue": "Miraj Cinemas: Shalini Shivani, Kothapet",
-      "time": "11:00 PM",
-      "date": "20261217",
-      "cat": "3D GOLD",
-      "price": "400.00",
-      "status": "0"
-    },
     "PIIC|35478|20261217|RECLINER ROWS": {
       "venue": "PVR Superplex Inorbit: LUXE, PXL, 4DX: Cyberabad",
       "time": "08:40 AM",
@@ -1728,19 +1816,19 @@
       "price": "774.00",
       "status": "0"
     },
-    "PIIC|35478|20261217|PRIME ROWS": {
-      "venue": "PVR Superplex Inorbit: LUXE, PXL, 4DX: Cyberabad",
-      "time": "08:40 AM",
-      "date": "20261217",
-      "cat": "PRIME ROWS",
-      "price": "538.00",
-      "status": "0"
-    },
     "PIIC|35478|20261217|LOUNGERS ROWS": {
       "venue": "PVR Superplex Inorbit: LUXE, PXL, 4DX: Cyberabad",
       "time": "08:40 AM",
       "date": "20261217",
       "cat": "LOUNGERS ROWS",
+      "price": "538.00",
+      "status": "0"
+    },
+    "PIIC|35478|20261217|PRIME ROWS": {
+      "venue": "PVR Superplex Inorbit: LUXE, PXL, 4DX: Cyberabad",
+      "time": "08:40 AM",
+      "date": "20261217",
+      "cat": "PRIME ROWS",
       "price": "538.00",
       "status": "0"
     },
@@ -1776,19 +1864,19 @@
       "price": "774.00",
       "status": "0"
     },
-    "PIIC|35480|20261217|PRIME ROWS": {
-      "venue": "PVR Superplex Inorbit: LUXE, PXL, 4DX: Cyberabad",
-      "time": "03:50 PM",
-      "date": "20261217",
-      "cat": "PRIME ROWS",
-      "price": "538.00",
-      "status": "0"
-    },
     "PIIC|35480|20261217|LOUNGERS ROWS": {
       "venue": "PVR Superplex Inorbit: LUXE, PXL, 4DX: Cyberabad",
       "time": "03:50 PM",
       "date": "20261217",
       "cat": "LOUNGERS ROWS",
+      "price": "538.00",
+      "status": "0"
+    },
+    "PIIC|35480|20261217|PRIME ROWS": {
+      "venue": "PVR Superplex Inorbit: LUXE, PXL, 4DX: Cyberabad",
+      "time": "03:50 PM",
+      "date": "20261217",
+      "cat": "PRIME ROWS",
       "price": "538.00",
       "status": "0"
     },
@@ -1838,6 +1926,86 @@
       "date": "20261217",
       "cat": "LOUNGERS ROWS",
       "price": "538.00",
+      "status": "0"
+    },
+    "MCSS|74115|20261217|3D EXECUTIVE": {
+      "venue": "Miraj Cinemas: Shalini Shivani, Kothapet",
+      "time": "10:00 AM",
+      "date": "20261217",
+      "cat": "3D EXECUTIVE",
+      "price": "345.00",
+      "status": "1"
+    },
+    "MCSS|74115|20261217|3D GOLD": {
+      "venue": "Miraj Cinemas: Shalini Shivani, Kothapet",
+      "time": "10:00 AM",
+      "date": "20261217",
+      "cat": "3D GOLD",
+      "price": "400.00",
+      "status": "0"
+    },
+    "MCSS|74116|20261217|3D EXECUTIVE": {
+      "venue": "Miraj Cinemas: Shalini Shivani, Kothapet",
+      "time": "01:15 PM",
+      "date": "20261217",
+      "cat": "3D EXECUTIVE",
+      "price": "345.00",
+      "status": "1"
+    },
+    "MCSS|74116|20261217|3D GOLD": {
+      "venue": "Miraj Cinemas: Shalini Shivani, Kothapet",
+      "time": "01:15 PM",
+      "date": "20261217",
+      "cat": "3D GOLD",
+      "price": "400.00",
+      "status": "0"
+    },
+    "MCSS|74117|20261217|3D EXECUTIVE": {
+      "venue": "Miraj Cinemas: Shalini Shivani, Kothapet",
+      "time": "04:30 PM",
+      "date": "20261217",
+      "cat": "3D EXECUTIVE",
+      "price": "345.00",
+      "status": "1"
+    },
+    "MCSS|74117|20261217|3D GOLD": {
+      "venue": "Miraj Cinemas: Shalini Shivani, Kothapet",
+      "time": "04:30 PM",
+      "date": "20261217",
+      "cat": "3D GOLD",
+      "price": "400.00",
+      "status": "0"
+    },
+    "MCSS|74118|20261217|3D EXECUTIVE": {
+      "venue": "Miraj Cinemas: Shalini Shivani, Kothapet",
+      "time": "07:45 PM",
+      "date": "20261217",
+      "cat": "3D EXECUTIVE",
+      "price": "345.00",
+      "status": "1"
+    },
+    "MCSS|74118|20261217|3D GOLD": {
+      "venue": "Miraj Cinemas: Shalini Shivani, Kothapet",
+      "time": "07:45 PM",
+      "date": "20261217",
+      "cat": "3D GOLD",
+      "price": "400.00",
+      "status": "0"
+    },
+    "MCSS|74119|20261217|3D EXECUTIVE": {
+      "venue": "Miraj Cinemas: Shalini Shivani, Kothapet",
+      "time": "11:00 PM",
+      "date": "20261217",
+      "cat": "3D EXECUTIVE",
+      "price": "345.00",
+      "status": "2"
+    },
+    "MCSS|74119|20261217|3D GOLD": {
+      "venue": "Miraj Cinemas: Shalini Shivani, Kothapet",
+      "time": "11:00 PM",
+      "date": "20261217",
+      "cat": "3D GOLD",
+      "price": "400.00",
       "status": "0"
     },
     "MRAA|46253|20261217|3D EXECUTIVE": {
@@ -1920,46 +2088,6 @@
       "price": "400.00",
       "status": "0"
     },
-    "MRGT|40220|20261217|3D EXECUTIVE": {
-      "venue": "Miraj Cinemas: Geeta, Chandanagar",
-      "time": "10:00 AM",
-      "date": "20261217",
-      "cat": "3D EXECUTIVE",
-      "price": "345.00",
-      "status": "1"
-    },
-    "MRGT|40225|20261217|3D EXECUTIVE": {
-      "venue": "Miraj Cinemas: Geeta, Chandanagar",
-      "time": "01:15 PM",
-      "date": "20261217",
-      "cat": "3D EXECUTIVE",
-      "price": "345.00",
-      "status": "1"
-    },
-    "MRGT|40226|20261217|3D EXECUTIVE": {
-      "venue": "Miraj Cinemas: Geeta, Chandanagar",
-      "time": "04:30 PM",
-      "date": "20261217",
-      "cat": "3D EXECUTIVE",
-      "price": "345.00",
-      "status": "1"
-    },
-    "MRGT|40227|20261217|3D EXECUTIVE": {
-      "venue": "Miraj Cinemas: Geeta, Chandanagar",
-      "time": "07:45 PM",
-      "date": "20261217",
-      "cat": "3D EXECUTIVE",
-      "price": "345.00",
-      "status": "1"
-    },
-    "MRGT|40228|20261217|3D EXECUTIVE": {
-      "venue": "Miraj Cinemas: Geeta, Chandanagar",
-      "time": "11:05 PM",
-      "date": "20261217",
-      "cat": "3D EXECUTIVE",
-      "price": "345.00",
-      "status": "1"
-    },
     "PRCX|15308|20261217|RECLINER": {
       "venue": "PVR: RK Cineplex, Hyderabad",
       "time": "09:05 AM",
@@ -2040,13 +2168,53 @@
       "price": "345.00",
       "status": "1"
     },
+    "MRGT|40220|20261217|3D EXECUTIVE": {
+      "venue": "Miraj Cinemas: Geeta, Chandanagar",
+      "time": "10:00 AM",
+      "date": "20261217",
+      "cat": "3D EXECUTIVE",
+      "price": "345.00",
+      "status": "1"
+    },
+    "MRGT|40225|20261217|3D EXECUTIVE": {
+      "venue": "Miraj Cinemas: Geeta, Chandanagar",
+      "time": "01:15 PM",
+      "date": "20261217",
+      "cat": "3D EXECUTIVE",
+      "price": "345.00",
+      "status": "1"
+    },
+    "MRGT|40226|20261217|3D EXECUTIVE": {
+      "venue": "Miraj Cinemas: Geeta, Chandanagar",
+      "time": "04:30 PM",
+      "date": "20261217",
+      "cat": "3D EXECUTIVE",
+      "price": "345.00",
+      "status": "1"
+    },
+    "MRGT|40227|20261217|3D EXECUTIVE": {
+      "venue": "Miraj Cinemas: Geeta, Chandanagar",
+      "time": "07:45 PM",
+      "date": "20261217",
+      "cat": "3D EXECUTIVE",
+      "price": "345.00",
+      "status": "1"
+    },
+    "MRGT|40228|20261217|3D EXECUTIVE": {
+      "venue": "Miraj Cinemas: Geeta, Chandanagar",
+      "time": "11:05 PM",
+      "date": "20261217",
+      "cat": "3D EXECUTIVE",
+      "price": "345.00",
+      "status": "1"
+    },
     "MRRG|26636|20261217|3D EXECUTIVE": {
       "venue": "Miraj Cinemas: Raghavendra, Malkajgiri",
       "time": "12:50 PM",
       "date": "20261217",
       "cat": "3D EXECUTIVE",
       "price": "225.00",
-      "status": "0"
+      "status": "1"
     },
     "MRRG|26636|20261217|3D GOLD": {
       "venue": "Miraj Cinemas: Raghavendra, Malkajgiri",
